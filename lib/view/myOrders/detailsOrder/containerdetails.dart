@@ -154,23 +154,26 @@ class ContainerDelete extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Row(
-                children: [
-                  InkWell(
-                    onTap: () {
-                      val.SwitchDetailsContainer("details");
-                    },
-                    child: CircleAvatar(
-                      radius: 15,
-                      backgroundColor: colorsApp.colorgreen2,
-                      child: Icon(
-                        Icons.close,
-                        color: colorsApp.colorbody,
-                        size: 15,
+              Container(
+                margin: EdgeInsets.symmetric(horizontal: 10),
+                child: Row(
+                  children: [
+                    InkWell(
+                      onTap: () {
+                        val.SwitchDetailsContainer("details");
+                      },
+                      child: CircleAvatar(
+                        radius: 15,
+                        backgroundColor: colorsApp.colorgreen2,
+                        child: Icon(
+                          Icons.close,
+                          color: colorsApp.colorbody,
+                          size: 15,
+                        ),
                       ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
               Container(
                 margin: EdgeInsets.only(top: 20),
@@ -233,23 +236,26 @@ class ContainerRate extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Row(
-                children: [
-                  InkWell(
-                    onTap: () {
-                      val.SwitchDetailsContainer("details");
-                    },
-                    child: CircleAvatar(
-                      radius: 15,
-                      backgroundColor: colorsApp.colorgreen2,
-                      child: Icon(
-                        Icons.close,
-                        color: colorsApp.colorbody,
-                        size: 15,
+              Container(
+                margin: EdgeInsets.symmetric(horizontal: 10),
+                child: Row(
+                  children: [
+                    InkWell(
+                      onTap: () {
+                        val.SwitchDetailsContainer("details");
+                      },
+                      child: CircleAvatar(
+                        radius: 15,
+                        backgroundColor: colorsApp.colorgreen2,
+                        child: Icon(
+                          Icons.close,
+                          color: colorsApp.colorbody,
+                          size: 15,
+                        ),
                       ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
               Container(
                 margin: EdgeInsets.only(top: 20),

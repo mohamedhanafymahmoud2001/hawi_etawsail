@@ -109,9 +109,9 @@ class MainViewState extends State<MainView> {
                                               BorderRadius.circular(50),
                                           child: ImageViewBanner(
                                               image:
-                                                  "${val.api.ip}/${val.home['data']['user']['image']}")
+                                                  "${val.home['data']['user']['image']}")
                                           //  Image.network(
-                                          //     "${val.api.ip}/${val.home['data']['user']['image']}"),
+                                          //     "${val.home['data']['user']['image']}"),
                                           ),
                                 ),
                                 SizedBox(width: 8),

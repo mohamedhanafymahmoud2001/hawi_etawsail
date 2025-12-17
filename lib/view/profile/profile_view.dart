@@ -76,7 +76,7 @@ class ProfileView extends StatelessWidget {
                                                           BorderRadius.circular(
                                                               50),
                                                       child: Image.network(
-                                                        "${val.api.ip}/${val.profile['data']['image']}",
+                                                        "${val.profile['data']['image']}",
                                                         fit: BoxFit.cover,
                                                       )),
                                             ),
@@ -293,8 +293,55 @@ class ProfileView extends StatelessWidget {
                                             mainAxisAlignment:
                                                 MainAxisAlignment.center,
                                             children: [
-                                              Text(
-                                                "تسجيل الخروج",
+                                              Text("${langLocal.langLocal['logout']!['${val.languagebox.get("language")}']}",
+                                                style: TextStyle(
+                                                  color: Colors.white
+                                                      .withOpacity(0.8),
+                                                  fontSize: 13,
+                                                  fontFamily: "Cairo",
+                                                  fontWeight: FontWeight.bold,
+                                                ),
+                                              ),
+                                              SizedBox(
+                                                width: 10,
+                                              ),
+                                              Icon(
+                                                size: 20,
+                                                Icons.logout,
+                                                color: Colors.white
+                                                    .withOpacity(0.7),
+                                              ),
+                                            ],
+                                          ),
+                                        ),
+                                      ),
+                                      SizedBox(height: 20),
+                                      MaterialButton(
+                                        onPressed: () {
+                                          val.LogOut();
+                                          dialogApp.checkdialog(context, () {
+                                            Navigator.of(context)
+                                                .pushAndRemoveUntil(
+                                              MaterialPageRoute(
+                                                  builder: (context) => Auth()),
+                                              (Route<dynamic> route) => false,
+                                            );
+                                          });
+                                        },
+                                        child: Container(
+                                          height: 48,
+                                          width: 200,
+                                          decoration: BoxDecoration(
+                                            color: ColorsApp().colorblackApp,
+                                            borderRadius:
+                                                BorderRadius.circular(24),
+                                          ),
+                                          child: Row(
+                                            mainAxisAlignment:
+                                                MainAxisAlignment.center,
+                                            children: [
+                                              Text("${langLocal.langLocal['deleteaccount']!['${val.languagebox.get("language")}']}"
+                                                ,
                                                 style: TextStyle(
                                                   color: Colors.white
                                                       .withOpacity(0.8),

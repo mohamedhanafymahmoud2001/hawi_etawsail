@@ -92,7 +92,7 @@ class EditProfileView extends StatelessWidget {
                                                 borderRadius:
                                                     BorderRadius.circular(50),
                                                 child: Image.network(
-                                                  "${val.api.ip}/${val.profile['data']['image']}",
+                                                  "${val.profile['data']['image']}",
                                                   fit: BoxFit.cover,
                                                 ))
                                     : ClipRRect(

@@ -141,7 +141,7 @@ class _Details extends State<Details> {
                               borderRadius: BorderRadius.circular(20), //
                               child: ImageView(
                                   image:
-                                      "${val.api.ip}/${val.showOrder['data']['image']}"),
+                                      "${val.showOrder['data']['image']}"),
                             ),
                           ),
                           SizedBox(

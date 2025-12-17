@@ -78,7 +78,7 @@ class _HomeView extends State<HomeView> {
                     return Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 8.0),
                         child: ImageViewBanner(
-                            image: "${val.api.ip}/${banners[i]['image']}"));
+                            image: "${banners[i]['image']}"));
                   },
                 ),
               ),

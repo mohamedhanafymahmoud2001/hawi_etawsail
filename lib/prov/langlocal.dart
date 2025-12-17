@@ -391,6 +391,10 @@ class LangLocal {
       "en": "Logout",
       "ar": "تسجيل الخروج",
     },
+    "deleteaccount": {
+      "en": "Delete Account",
+      "ar": "حذف الحساب",
+    },
 
     "delivery_within_city": {
       "en": "Delivery Within City",
